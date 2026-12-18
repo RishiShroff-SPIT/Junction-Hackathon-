@@ -1,0 +1,138 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "../vendor/shadcn-tailwind-4.13.0.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility scrollbar-gutter-stable {
+  scrollbar-gutter: stable;
+}
+
+/* Sage Garden — Light */
+:root {
+  --background: #f4f6f1;
+  --foreground: #1b241e;
+  --card: #fcfdfb;
+  --card-foreground: #1b241e;
+  --popover: #fcfdfb;
+  --popover-foreground: #1b241e;
+  --primary: #4f7754;
+  --primary-foreground: #ffffff;
+  --secondary: #e6ece2;
+  --secondary-foreground: #223026;
+  --muted: #eaf0e6;
+  --muted-foreground: #58695d;
+  --accent: #dce6d6;
+  --accent-foreground: #2f4f34;
+  --destructive: #c93b3b;
+  --border: #d4ded0;
+  --input: #cad6c5;
+  --ring: #4f7754;
+  --chart-1: #4f7754;
+  --chart-2: #6c9370;
+  --chart-3: #8bad8d;
+  --chart-4: #b28d54;
+  --chart-5: #3f6043;
+  --radius: 0.75rem;
+  --sidebar: #f8faf6;
+  --sidebar-foreground: #1b241e;
+  --sidebar-primary: #4f7754;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e6ece2;
+  --sidebar-accent-foreground: #1b241e;
+  --sidebar-border: #d4ded0;
+  --sidebar-ring: #4f7754;
+}
+
+/* Sage Garden — Dark */
+.dark {
+  --background: #0d130f;
+  --foreground: #edf2eb;
+  --card: #141d17;
+  --card-foreground: #edf2eb;
+  --popover: #162019;
+  --popover-foreground: #edf2eb;
+  --primary: #7ca881;
+  --primary-foreground: #0b120d;
+  --secondary: #1d2921;
+  --secondary-foreground: #edf2eb;
+  --muted: #19241d;
+  --muted-foreground: #96a89a;
+  --accent: #223126;
+  --accent-foreground: #a8cfa9;
+  --destructive: #e05d5d;
+  --border: rgba(196, 218, 193, 0.13);
+  --input: rgba(196, 218, 193, 0.18);
+  --ring: #7ca881;
+  --chart-1: #7ca881;
+  --chart-2: #5a8560;
+  --chart-3: #9cc29f;
+  --chart-4: #c6a46b;
+  --chart-5: #4b7050;
+  --sidebar: #111813;
+  --sidebar-foreground: #edf2eb;
+  --sidebar-primary: #7ca881;
+  --sidebar-primary-foreground: #0b120d;
+  --sidebar-accent: #1d2921;
+  --sidebar-accent-foreground: #edf2eb;
+  --sidebar-border: rgba(196, 218, 193, 0.13);
+  --sidebar-ring: #7ca881;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
